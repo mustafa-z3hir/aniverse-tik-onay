@@ -1,0 +1,107 @@
+/* Genel Sayfa Ayarları */
+body {
+    background-color: #f4f6fb !important;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* Üst Güvenlik Çubuğu */
+.top-security-bar {
+    background-color: #0f172a;
+    color: #ffffff;
+    font-family: monospace;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Kart Sınırlandırması */
+.official-card {
+    max-width: 540px;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 14px !important;
+}
+
+/* AniVerse Gradyan Başlık */
+.official-header {
+    background: linear-gradient(135deg, #312e81 0%, #6366f1 100%) !important;
+    color: #ffffff !important;
+}
+
+.header-icon-box {
+    background-color: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.official-badge {
+    background-color: #10b981 !important;
+    font-size: 11px !important;
+    letter-spacing: 0.5px;
+}
+
+/* Bilgilendirme Kutusu */
+.official-alert {
+    background-color: #eef2ff !important;
+    color: #312e81 !important;
+    border-color: #e0e7ff !important;
+}
+
+/* Form Elemanları */
+.official-label {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #475569;
+    letter-spacing: 0.5px;
+}
+
+.official-input {
+    border: 1px solid #cbd5e1 !important;
+    padding: 10px 14px !important;
+    font-size: 14px !important;
+    border-radius: 8px !important;
+}
+
+.official-input:focus {
+    border-color: #6366f1 !important;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.18) !important;
+}
+
+/* Doğrulama Alanı */
+.security-auth-section {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+}
+
+.img-caption {
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+/* Gönder Butonu */
+.btn-official {
+    background-color: #4f46e5 !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 8px !important;
+    transition: all 0.2s ease-in-out !important;
+}
+
+.btn-official:hover {
+    background-color: #4338ca !important;
+    transform: translateY(-1px);
+}
+
+.btn-official:active {
+    transform: translateY(0);
+}
+
+/* Footer */
+.official-footer {
+    background-color: #f8fafc !important;
+    font-size: 11px;
+}
+
+.global-footer {
+    background-color: #e2e8f0;
+}

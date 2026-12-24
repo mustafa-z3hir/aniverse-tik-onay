@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AniVerse | Resmi Hesap Doğrulama ve Rozet Portalı</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="d-flex flex-column justify-content-between">
+
+    <div class="top-security-bar text-center py-2 px-3">
+        <i class="fas fa-shield-halved me-1"></i> ANIVERSE GÜVENLİ DOĞRULAMA ALTYAPISI (SSL / 2FA PROTECTED)
+    </div>
+
+    <div class="container my-5 flex-grow-1 d-flex align-items-center justify-content-center">
+        <div class="card official-card shadow-lg border-0 overflow-hidden w-100">
+
+            <div class="card-header official-header p-4">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="header-icon-box rounded p-2">
+                            <i class="fas fa-circle-check fs-4 text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="mb-0 fw-bold">AniVerse Verified</h4>
+                            <small class="text-white-50">Resmi Hesap Doğrulama ve Mavi Tik Başvuru Paneli</small>
+                        </div>
+                    </div>
+                    <span class="badge official-badge rounded-pill px-3 py-2">RESMİ PORTAL</span>
+                </div>
+            </div>
+
+            <div class="alert official-alert border-0 border-bottom rounded-0 m-0 p-3 d-flex gap-3 align-items-start">
+                <i class="fas fa-circle-info fs-5 mt-1"></i>
+                <div class="small">
+                    <strong class="d-block mb-1">Doğrulama Kriterleri:</strong>
+                    AniVerse onaylı rozet başvuruları; <strong>içerik üreticileri, çeviri ekipleri (fansub) ve topluluk yöneticileri</strong> için değerlendirilmektedir. AniVerse hiçbir zaman hesap şifrenizi istemez.
+                </div>
+            </div>
+
+            <form id="aniverseVerificationForm" class="card-body p-4">
+
+                <div class="mb-3">
+                    <label class="form-label official-label" for="usernameInput">AniVerse Kullanıcı Adı</label>
+                    <div class="input-group">
+                        <span class="input-group-text bg-light text-secondary">@</span>
+                        <input type="text" id="usernameInput" required placeholder="kullanici_adi" class="form-control official-input">
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label official-label" for="categorySelect">Profil Kategorisi</label>
+                    <select id="categorySelect" required class="form-select official-input">
+                        <option value="" disabled selected>Profil türünü seçiniz...</option>
+                        <option value="creator">Anime İçerik Üreticisi / Yayıncı</option>
+                        <option value="fansub">Çeviri / Fansub Ekibi</option>
+                        <option value="developer">Topluluk Geliştiricisi / Moderatör</option>
+                        <option value="partner">Resmi Partner / Stüdyo</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label official-label" for="profileUrlInput">Referans Profil / Portfolyo Bağlantısı</label>
+                    <input type="url" id="profileUrlInput" required placeholder="https://aniverse.example.com/@kullanici_adi" class="form-control official-input">
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label official-label" for="docUpload">Doğrulama Belgesi / Ekip Kanıtı</label>
+                    <input type="file" required accept=".pdf,.jpg,.jpeg,.png" class="form-control official-input" id="docUpload">
+                    <div class="form-text text-muted small mt-1">
+                        Ekip/kanal sahipliğini gösteren ekran görüntüsü veya belge yükleyin (PDF, JPG, PNG).
+                    </div>
+                </div>
+
+                <div class="security-auth-section p-3 rounded mb-4">
+                    <div class="d-flex align-items-center gap-2 mb-2 text-dark small fw-bold text-uppercase">
+                        <i class="fas fa-envelope-circle-check text-primary"></i>
+                        <span>İletişim &amp; 2FA Onayı</span>
+                    </div>
+                    <div class="mb-2">
+                        <label class="form-label small text-muted mb-1" for="emailInput">Kayıtlı E-posta Adresi</label>
+                        <input type="email" id="emailInput" required placeholder="ornek@aniverse.example.com" class="form-control bg-white">
+                    </div>
+                    <p class="text-muted m-0 img-caption">
+                        * Başvurunuz onaylandıktan sonra tek kullanımlık doğrulama bağlantısı kayıtlı e-posta adresinize gönderilir.
+                    </p>
+                </div>
+
+                <button type="submit" class="btn btn-official w-100 py-2 fw-bold shadow-sm">
+                    <i class="fas fa-check-double me-1"></i> Başvuruyu Gönder
+                </button>
+
+                <div id="statusMessage" class="alert alert-success mt-3 mb-0 d-none small" role="alert"></div>
+            </form>
+
+            <div class="card-footer official-footer px-4 py-3 border-top d-flex justify-content-between align-items-center text-muted">
+                <span class="d-flex align-items-center gap-1">
+                    <i class="fas fa-user-shield text-success"></i> AniVerse Trust &amp; Verification Demo
+                </span>
+                <span class="fw-bold text-uppercase">TLS 1.3</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="w-100 text-center py-3 global-footer border-top text-muted small fw-medium">
+        © 2026 AniVerse Community Platform. Tüm Hakları Saklıdır.
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById('aniverseVerificationForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const user = document.getElementById('usernameInput').value.trim();
+            const box = document.getElementById('statusMessage');
+            box.textContent = `@${user} için AniVerse doğrulama başvurunuz alındı (Demo). İnceleme sonucu e-posta adresinize iletilecektir.`;
+            box.classList.remove('d-none');
+            e.target.reset();
+        });
+    </script>
+</body>
+</html>
