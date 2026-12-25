@@ -1,5 +1,8 @@
 # AniVerse Verified — Hesap Doğrulama & Rozet Portalı
 
+[![Live Demo](https://img.shields.io/badge/LIVE%20DEMO-OPEN%20NOW-00D9FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://mustafa-z3hir.github.io/aniverse-tik-onay/)
+
+
 AniVerse topluluk platformu için içerik üreticileri, çeviri (fansub) ekipleri, geliştiriciler ve resmi partnerlerin onaylı rozet (mavi tik) başvurusu yapabilmesi amacıyla geliştirilmiş responsive Bootstrap 5 arayüzü.
 
 ## Özellikler
