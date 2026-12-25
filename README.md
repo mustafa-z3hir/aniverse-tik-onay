@@ -13,3 +13,6 @@ AniVerse topluluk platformu için içerik üreticileri, çeviri (fansub) ekipler
 
 ## Kullanım
 `index.html` dosyasını tarayıcıda doğrudan açarak önizleyebilirsiniz.
+
+## Brand & Trademark Notice
+The source code is licensed under MIT, however the **AniVerse** name, brand identity, and logos are proprietary to **Mustafa Işık** and may not be used in forks or derivative deployments without written permission.
