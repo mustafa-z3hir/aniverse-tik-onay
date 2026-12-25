@@ -7,7 +7,7 @@ body {
 
 /* Üst Güvenlik Çubuğu */
 .top-security-bar {
-    background-color: #0f172a;
+    background-color: #1c1917;
     color: #ffffff;
     font-family: monospace;
     font-size: 12px;
@@ -24,7 +24,7 @@ body {
 
 /* AniVerse Gradyan Başlık */
 .official-header {
-    background: linear-gradient(135deg, #312e81 0%, #6366f1 100%) !important;
+    background: linear-gradient(135deg, #881337 0%, #be123c 100%) !important;
     color: #ffffff !important;
 }
 
@@ -41,9 +41,9 @@ body {
 
 /* Bilgilendirme Kutusu */
 .official-alert {
-    background-color: #eef2ff !important;
-    color: #312e81 !important;
-    border-color: #e0e7ff !important;
+    background-color: #fff1f2 !important;
+    color: #881337 !important;
+    border-color: #ffe4e6 !important;
 }
 
 /* Form Elemanları */
@@ -63,8 +63,8 @@ body {
 }
 
 .official-input:focus {
-    border-color: #6366f1 !important;
-    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.18) !important;
+    border-color: #be123c !important;
+    box-shadow: 0 0 0 3px rgba(190, 18, 60, 0.18) !important;
 }
 
 /* Doğrulama Alanı */
@@ -80,7 +80,7 @@ body {
 
 /* Gönder Butonu */
 .btn-official {
-    background-color: #4f46e5 !important;
+    background-color: #be123c !important;
     color: #ffffff !important;
     border: none !important;
     border-radius: 8px !important;
@@ -88,7 +88,7 @@ body {
 }
 
 .btn-official:hover {
-    background-color: #4338ca !important;
+    background-color: #9f1239 !important;
     transform: translateY(-1px);
 }
 
